@@ -14,8 +14,8 @@ class ApplePimCli < Formula
   # The signed binaries carry a requirement anchored on Apple's certificate
   # chain and team OU instead, which is independent of the binary's contents,
   # so a grant survives every upgrade and certificate renewal.
-  url "https://github.com/omarshahine/apple-pim/releases/download/v3.20.0/apple-pim-clis-3.20.0-universal.zip"
-  sha256 "b16054a290da06a35cf151f57674e7ac9334216fa4f4b96553592e08ff9b83f9"
+  url "https://github.com/omarshahine/apple-pim/releases/download/v3.20.1/apple-pim-clis-3.20.1-universal.zip"
+  sha256 "736d5b16f47cc035d72956c772baced12ec84d006e242cc33da5b54727be48dc"
   license "MIT"
 
   # macOS 13 is the package's deployment target. The binaries are universal
