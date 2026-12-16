@@ -5,8 +5,7 @@ cask "spotmoji" do
   version "0.3.4"
   sha256 "f3de7261315dc5f3a2976ddd16f03fd0d2001f31bbd750def8fbaf5c4bf05065"
 
-  url "https://github.com/omarshahine/homebrew-tap/releases/download/spotmoji-v#{version}/Spotmoji-#{version}.zip",
-      verified: "github.com/omarshahine/homebrew-tap/"
+  url "https://github.com/omarshahine/homebrew-tap/releases/download/spotmoji-v#{version}/Spotmoji-#{version}.zip"
   name "Spotmoji"
   desc "Spotlight-first native emoji picker"
   homepage "https://omarknows.app/spotmoji/"
