@@ -3,8 +3,8 @@ class AqaraCli < Formula
 
   desc "Command-line client for the Aqara Open Cloud API"
   homepage "https://github.com/omarshahine/aqara-cli"
-  url "https://github.com/omarshahine/aqara-cli/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "c57b35b609505592cac2d69219092ed0557e6f12f4b5c67fe5b880d28b8b26f6"
+  url "https://github.com/omarshahine/aqara-cli/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "29b49d3634276966e97f4774073b4989830d35937e69e7b8161033fbd40b9176"
   license "MIT"
   head "https://github.com/omarshahine/aqara-cli.git", branch: "main"
 
