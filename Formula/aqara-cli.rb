@@ -25,13 +25,17 @@ class AqaraCli < Formula
 
         1. Register a developer app at https://developer.aqara.com
         2. Add http://localhost:8765/callback as an authorized Redirect URI
-        3. Save credentials:  aqara auth set-app --app-id ... --app-key ... --key-id ...
+        3. Pipe the app key from your secret manager into:
+           aqara auth set-app --app-id ... --app-key-stdin --key-id ...
         4. Bootstrap tokens:  aqara auth browser-flow
         5. Pick a default home:  aqara homes && aqara home set "Your Home"
         6. Install the refresher (optional):  aqara auth install-refresher
 
       Credentials land at ~/.config/aqara-cli/credentials.json (mode 600).
-      Env vars (AQARA_OPEN_*) override the credentials file if set.
+      App settings can be overridden by environment variables.
+      A saved token pair takes precedence over exported tokens.
+      aqara refresh saves rotated tokens and prints only a status summary.
+      aqara auth install-refresher requires a refresh token saved in credentials.json.
     EOS
   end
 
