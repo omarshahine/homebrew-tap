@@ -1,8 +1,8 @@
 class TraktCli < Formula
   desc "Track movies and TV shows via the Trakt.tv API"
   homepage "https://github.com/omarshahine/trakt-plugin"
-  url "https://github.com/omarshahine/trakt-plugin/archive/refs/tags/v1.12.3.tar.gz"
-  sha256 "beb551c296469572d0bd6bafe3964679c682d2589408b704101abfdd31480115"
+  url "https://github.com/omarshahine/trakt-plugin/archive/refs/tags/v1.13.0.tar.gz"
+  sha256 "11cffe1ff792793fe3198e92b3f0efd8100333798d40d06f8bbfabddd737977f"
   license "MIT"
   head "https://github.com/omarshahine/trakt-plugin.git", branch: "main"
 
