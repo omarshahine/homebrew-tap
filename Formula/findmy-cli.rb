@@ -1,8 +1,8 @@
 class FindmyCli < Formula
   desc "Query Find My friend locations via macOS FindMy.app UI scraping"
   homepage "https://github.com/omarshahine/findmy-cli"
-  url "https://github.com/omarshahine/findmy-cli/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "be24020c47d99d6fcb6d544301f683facc14cc9433fb16a32350c52ec6c7e7db"
+  url "https://github.com/omarshahine/findmy-cli/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "731a0081182f15a16ca112b318a5da575b0ed560885a0a40b983955ee8175199"
   license "MIT"
   head "https://github.com/omarshahine/findmy-cli.git", branch: "main"
 
